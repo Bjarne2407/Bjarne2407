@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-night.png">
-  <img alt="Bjarne Lass" src="header-paper.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Bjarne2407/Bjarne2407/raw/main/header-night.png">
+  <img alt="Bjarne Lass" src="https://github.com/Bjarne2407/Bjarne2407/raw/main/header-paper.png">
 </picture>
 
 Building AI products that people actually use.
